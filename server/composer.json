@@ -1,0 +1,10 @@
+{
+    "name": "lordv/server",
+    "require": {
+        "paymongo/paymongo-php": "^0.0.0",
+        "guzzlehttp/guzzle": "^7.9",
+        "vlucas/phpdotenv": "^5.6",
+        "phpmailer/phpmailer": "^6.10",
+        "ralouphie/getallheaders": "3.0"
+    }
+}
